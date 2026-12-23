@@ -23,7 +23,7 @@ class Student{
     }
 }
 
-public class EncapsulationEx {
+public class  EncapsulationEx {
     public static void main(String[] args) {
         Student obj=new Student();
         obj.sname="siddhu";

@@ -24,6 +24,8 @@ public class inheritanceEx {
 acquiring properties & methods from 1 class to another class
 total 5
 single
+multiple
+hybrid
 multi level
 hierarchial
 java doesn't support multiple & hybrid
